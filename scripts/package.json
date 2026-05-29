@@ -1,0 +1,9 @@
+{
+  "name": "fashion-store-scripts",
+  "version": "1.0.0",
+  "description": "Scripts for interacting with fashion store Firestore database",
+  "main": "upload_products.js",
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  }
+}

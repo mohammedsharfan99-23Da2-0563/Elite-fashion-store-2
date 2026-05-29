@@ -1,0 +1,123 @@
+{
+  "__collections__": {
+    "products": {
+      "product1": {
+        "name": "Classic White T-Shirt",
+        "description": "Premium quality cotton t-shirt with a comfortable fit. Perfect for everyday wear.",
+        "price": 29.99,
+        "category": "Men",
+        "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500",
+        "rating": 4.5,
+        "sizes": ["S", "M", "L", "XL", "XXL"],
+        "colors": ["White", "Black", "Gray", "Navy"],
+        "isFeatured": true,
+        "createdAt": "2024-01-15T10:00:00.000Z",
+        "__collections__": {}
+      },
+      "product2": {
+        "name": "Slim Fit Denim Jeans",
+        "description": "Modern slim fit jeans with stretch fabric for maximum comfort.",
+        "price": 59.99,
+        "category": "Men",
+        "imageUrl": "https://images.unsplash.com/photo-1542272454315-4c01d7abdf4a?w=500",
+        "rating": 4.3,
+        "sizes": ["28", "30", "32", "34", "36", "38"],
+        "colors": ["Blue", "Black", "Gray", "Light Blue"],
+        "isFeatured": true,
+        "createdAt": "2024-01-14T09:30:00.000Z",
+        "__collections__": {}
+      },
+      "product3": {
+        "name": "Floral Summer Dress",
+        "description": "Beautiful floral print dress perfect for summer occasions.",
+        "price": 79.99,
+        "category": "Women",
+        "imageUrl": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=500",
+        "rating": 4.7,
+        "sizes": ["XS", "S", "M", "L", "XL"],
+        "colors": ["Red Floral", "Blue Floral", "Pink Floral"],
+        "isFeatured": true,
+        "createdAt": "2024-01-13T14:20:00.000Z",
+        "__collections__": {}
+      },
+      "product4": {
+        "name": "Designer Leather Handbag",
+        "description": "Genuine leather handbag with multiple compartments. Gold-tone hardware.",
+        "price": 149.99,
+        "category": "Accessories",
+        "imageUrl": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500",
+        "rating": 4.8,
+        "sizes": [],
+        "colors": ["Brown", "Black", "Tan", "Red"],
+        "isFeatured": true,
+        "createdAt": "2024-01-12T11:15:00.000Z",
+        "__collections__": {}
+      },
+      "product5": {
+        "name": "Air Runner Sneakers",
+        "description": "Lightweight running shoes with cushioned sole for maximum comfort.",
+        "price": 89.99,
+        "category": "Men",
+        "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+        "rating": 4.6,
+        "sizes": ["7", "8", "9", "10", "11", "12", "13"],
+        "colors": ["White/Red", "Black/White", "Gray/Blue"],
+        "isFeatured": true,
+        "createdAt": "2024-01-11T16:45:00.000Z",
+        "__collections__": {}
+      },
+      "product6": {
+        "name": "Kids Graphic Hoodie",
+        "description": "Soft and warm hoodie for kids with fun graphic prints.",
+        "price": 34.99,
+        "category": "Kids",
+        "imageUrl": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=500",
+        "rating": 4.4,
+        "sizes": ["4T", "5T", "6", "7", "8", "10", "12"],
+        "colors": ["Blue", "Red", "Green", "Yellow", "Purple"],
+        "isFeatured": false,
+        "createdAt": "2024-01-10T08:00:00.000Z",
+        "__collections__": {}
+      },
+      "product7": {
+        "name": "Aviator Sunglasses",
+        "description": "Classic aviator style sunglasses with UV400 protection.",
+        "price": 49.99,
+        "category": "Accessories",
+        "imageUrl": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500",
+        "rating": 4.2,
+        "sizes": [],
+        "colors": ["Gold/Brown", "Silver/Black", "Black/Gray"],
+        "isFeatured": false,
+        "createdAt": "2024-01-09T13:30:00.000Z",
+        "__collections__": {}
+      },
+      "product8": {
+        "name": "Elegant Wool Coat",
+        "description": "Sophisticated wool blend coat for winter. Double-breasted design.",
+        "price": 199.99,
+        "category": "Women",
+        "imageUrl": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=500",
+        "rating": 4.9,
+        "sizes": ["XS", "S", "M", "L", "XL"],
+        "colors": ["Camel", "Black", "Gray", "Navy"],
+        "isFeatured": true,
+        "createdAt": "2024-01-08T10:45:00.000Z",
+        "__collections__": {}
+      },
+      "product9": {
+        "name": "Minimalist Watch",
+        "description": "Sleek minimalist watch with genuine leather strap. Japanese quartz movement.",
+        "price": 79.99,
+        "category": "Accessories",
+        "imageUrl": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=500",
+        "rating": 4.7,
+        "sizes": [],
+        "colors": ["Brown/Silver", "Black/Silver", "Brown/Gold"],
+        "isFeatured": true,
+        "createdAt": "2024-01-04T14:00:00.000Z",
+        "__collections__": {}
+      }
+    }
+  }
+}
